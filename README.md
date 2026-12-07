@@ -31,7 +31,6 @@ I'm Nikita, **Flln1215** on most places online. I keep servers running and write
 | --- | --- |
 | [**horizon&#8209;kiln**](https://github.com/Flln1215/horizon-kiln) | Runs unmodified Java Fabric mods inside Horizon, the Rust rewrite of Minecraft. |
 | [**infra**](https://github.com/Flln1215/infra) | Ansible for my homelab and VPS. |
-| [**ask-first**](https://github.com/Flln1215/ask-first) | A Claude skill that asks you the right questions before it starts a task. |
 
 ### Contact
 
