@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Nikita Pavelko, also known as Flln1215. Junior DevOps / SRE." src="assets/header-light.svg" width="100%">
+  <img alt="Nikita Pavelko, also known as Flln1215. Junior DevOps / SRE." src="assets/header-light.svg" width="480">
 </picture>
 
 <p>
