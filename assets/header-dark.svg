@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-label="Nikita Pavelko, Flln1215. Junior DevOps / SRE.">
+  <style>
+    .m { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; fill: #e6edf3; }
+    .d { fill: #7d8590; } .k { fill: #79c0ff; } .s { fill: #a5d6ff; }
+    .a { fill: #ffa657; font-weight: 700; } .ok { fill: #3fb950; font-weight: 700; }
+    .big { font-size: 30px; }
+    .cur { fill: #e6edf3; animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect x="0.5" y="0.5" width="859" height="299" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <path d="M0.5 10.5a10 10 0 0 1 10-10h839a10 10 0 0 1 10 10V36H0.5z" fill="#161b22"/>
+  <line x1="0.5" y1="36" x2="859.5" y2="36" stroke="#30363d"/>
+  <text class="m d" x="22" y="23" font-size="13">inventory/people.yml</text>
+  <text class="m d" x="838" y="23" font-size="13" text-anchor="end">ansible</text>
+
+  <text class="m" x="22" y="68"><tspan class="k">all</tspan>:</text>
+  <text class="m" x="22" y="92"><tspan dx="20" class="k">hosts</tspan>:</text>
+  <text class="m big" x="62" y="128"><tspan class="a">flln1215</tspan><tspan class="d">:</tspan></text>
+  <text class="m" x="82" y="158"><tspan class="k">name</tspan>: <tspan class="s">Nikita Pavelko</tspan></text>
+  <text class="m" x="82" y="180"><tspan class="k">role</tspan>: <tspan class="s">Junior DevOps / SRE</tspan></text>
+  <text class="m" x="82" y="202"><tspan class="k">works_at</tspan>: [<tspan class="s">AlaCraft</tspan>, <tspan class="s">Ala Lab</tspan>]</text>
+  <text class="m" x="82" y="224"><tspan class="k">cv</tspan>: <tspan class="s">nikitapavelko.dev</tspan></text>
+  <text class="m" x="82" y="246"><tspan class="k">aliases</tspan>: [<tspan class="s">Manager1215</tspan>]</text>
+
+  <line x1="470" y1="60" x2="470" y2="250" stroke="#30363d" stroke-dasharray="3 5"/>
+  <text class="m d" x="500" y="68"># keep servers running,</text>
+  <text class="m d" x="500" y="90"># write down how, in code</text>
+  <text class="m" x="500" y="158"><tspan class="d">$</tspan> ansible flln1215 -m ping</text>
+  <text class="m" x="500" y="182"><tspan class="a">flln1215</tspan> | <tspan class="ok">SUCCESS</tspan> =&gt; {</text>
+  <text class="m" x="520" y="204"><tspan class="k">"ping"</tspan>: <tspan class="s">"pong"</tspan></text>
+  <text class="m" x="500" y="226">}</text>
+  <text class="m" x="500" y="250"><tspan class="d">$</tspan></text>
+  <rect class="cur" x="516" y="238" width="9" height="16"/>
+</svg>
