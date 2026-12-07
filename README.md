@@ -1,15 +1,19 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Nikita Pavelko, also known as Flln1215. Junior DevOps / SRE." src="assets/header-light.svg" width="480">
+  <img align="left" hspace="12" alt="Nikita Pavelko, also known as Flln1215. Junior DevOps / SRE." src="assets/header-light.svg" width="480">
 </picture>
 
-<p>
-  <a href="https://nikitapavelko.dev"><img alt="CV: nikitapavelko.dev" src="https://img.shields.io/badge/cv-nikitapavelko.dev-e3741c?style=flat-square&labelColor=30363d"></a>
-  <a href="https://alacraft.day"><img alt="AlaCraft" src="https://img.shields.io/badge/devops-alacraft.day-e3741c?style=flat-square&labelColor=30363d"></a>
-  <a href="https://alalab.work"><img alt="Ala Lab" src="https://img.shields.io/badge/mods-alalab.work-e3741c?style=flat-square&labelColor=30363d"></a>
-  <a href="https://t.me/manager1215"><img alt="Telegram" src="https://img.shields.io/badge/telegram-%40manager1215-e3741c?style=flat-square&labelColor=30363d&logo=telegram&logoColor=white"></a>
-</p>
+<br>
+<a href="https://nikitapavelko.dev"><img alt="CV: nikitapavelko.dev" src="https://img.shields.io/badge/cv-nikitapavelko.dev-e3741c?style=for-the-badge&labelColor=30363d"></a><br>
+<a href="https://alacraft.day"><img alt="AlaCraft" src="https://img.shields.io/badge/devops-alacraft.day-e3741c?style=for-the-badge&labelColor=30363d"></a><br>
+<a href="https://alalab.work"><img alt="Ala Lab" src="https://img.shields.io/badge/mods-alalab.work-e3741c?style=for-the-badge&labelColor=30363d"></a><br><br>
+<a href="mailto:nekit08.pav@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-nekit08.pav%40gmail.com-e3741c?style=for-the-badge&labelColor=30363d&logo=gmail&logoColor=white"></a><br>
+<a href="https://t.me/manager1215"><img alt="Telegram" src="https://img.shields.io/badge/telegram-%40manager1215-e3741c?style=for-the-badge&labelColor=30363d&logo=telegram&logoColor=white"></a><br>
+<img alt="Discord: manager1215" src="https://img.shields.io/badge/discord-manager1215-e3741c?style=for-the-badge&labelColor=30363d&logo=discord&logoColor=white">
+
+<br clear="left">
+<br>
 
 I'm Nikita, **Flln1215** on most places online. I keep servers running and write down how, in code. On the side I test and design Minecraft mods.
 
@@ -31,13 +35,5 @@ I'm Nikita, **Flln1215** on most places online. I keep servers running and write
 | --- | --- |
 | [**horizon&#8209;kiln**](https://github.com/Flln1215/horizon-kiln) | Runs unmodified Java Fabric mods inside Horizon, the Rust rewrite of Minecraft. |
 | [**infra**](https://github.com/Flln1215/infra) | Ansible for my homelab and VPS. |
-
-### Contact
-
-<p>
-  <a href="mailto:nekit08.pav@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-nekit08.pav%40gmail.com-e3741c?style=flat-square&labelColor=30363d&logo=gmail&logoColor=white"></a>
-  <a href="https://t.me/manager1215"><img alt="Telegram" src="https://img.shields.io/badge/telegram-%40manager1215-e3741c?style=flat-square&labelColor=30363d&logo=telegram&logoColor=white"></a>
-  <img alt="Discord: manager1215" src="https://img.shields.io/badge/discord-manager1215-e3741c?style=flat-square&labelColor=30363d&logo=discord&logoColor=white">
-</p>
 
 <sub>flln1215 | SUCCESS</sub>
